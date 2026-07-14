@@ -1,0 +1,17 @@
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\bin\Debug\net10.0\EmployeeManagement.Application.deps.json
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\bin\Debug\net10.0\EmployeeManagement.Application.runtimeconfig.json
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\bin\Debug\net10.0\EmployeeManagement.Application.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\bin\Debug\net10.0\EmployeeManagement.Application.pdb
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\bin\Debug\net10.0\EmployeeManagement.Domain.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\bin\Debug\net10.0\EmployeeManagement.Domain.pdb
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.csproj.AssemblyReference.cache
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.AssemblyInfoInputs.cache
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.AssemblyInfo.cs
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.csproj.CoreCompileInputs.cache
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\Employee.16DA35CB.Up2Date
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\refint\EmployeeManagement.Application.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.pdb
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\EmployeeManagement.Application.genruntimeconfig.cache
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Application\obj\Debug\net10.0\ref\EmployeeManagement.Application.dll

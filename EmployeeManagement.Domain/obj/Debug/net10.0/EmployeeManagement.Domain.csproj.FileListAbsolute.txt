@@ -1,0 +1,11 @@
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\bin\Debug\net10.0\EmployeeManagement.Domain.deps.json
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\bin\Debug\net10.0\EmployeeManagement.Domain.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\bin\Debug\net10.0\EmployeeManagement.Domain.pdb
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\EmployeeManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\EmployeeManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\EmployeeManagement.Domain.AssemblyInfo.cs
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\EmployeeManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\EmployeeManagement.Domain.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\refint\EmployeeManagement.Domain.dll
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\EmployeeManagement.Domain.pdb
+C:\Users\dhatr\OneDrive\Desktop\.net\EmployeeManagementAPI\EmployeeManagement.Domain\obj\Debug\net10.0\ref\EmployeeManagement.Domain.dll
